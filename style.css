@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Roboto+Mono:wght@400;500;600;700&display=swap');
-
+ 
 :root {
     --background: #080d16;
     --panel: rgba(13, 21, 34, 0.94);
@@ -11,9 +11,9 @@
     --muted: #9ba8b8;
     --border: rgba(255, 255, 255, 0.12);
 }
-
+ 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-
+ 
 html, body {
     width: 100%;
     height: 100%;
@@ -22,16 +22,16 @@ html, body {
     color: var(--white);
     font-family: 'Roboto Mono', monospace;
 }
-
+ 
 button, select { font: inherit; }
 button { cursor: pointer; border: none; }
-
+ 
 .screen { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hidden { display: none !important; }
-
-
+ 
+ 
 /* ========================= MAIN MENU ========================= */
-
+ 
 .menu-screen {
     display: flex;
     justify-content: center;
@@ -40,9 +40,9 @@ button { cursor: pointer; border: none; }
         linear-gradient(rgba(4, 9, 17, 0.78), rgba(4, 9, 17, 0.94)),
         radial-gradient(circle at 50% 45%, #283c55, #080d16 70%);
 }
-
+ 
 .menu-content { width: min(90%, 850px); text-align: center; padding: 50px 30px; }
-
+ 
 .eyebrow {
     color: var(--yellow);
     font-size: 12px;
@@ -50,7 +50,7 @@ button { cursor: pointer; border: none; }
     letter-spacing: 4px;
     margin-bottom: 20px;
 }
-
+ 
 .menu-content h1 {
     font-family: 'Orbitron', sans-serif;
     font-size: clamp(42px, 8vw, 92px);
@@ -58,9 +58,9 @@ button { cursor: pointer; border: none; }
     line-height: 1.1;
     letter-spacing: -4px;
 }
-
+ 
 .menu-content h1 span { display: block; color: var(--red); }
-
+ 
 .subtitle {
     font-family: 'Orbitron', sans-serif;
     font-size: 18px;
@@ -68,7 +68,7 @@ button { cursor: pointer; border: none; }
     letter-spacing: 9px;
     margin-top: 22px;
 }
-
+ 
 .description {
     color: #bdc8d5;
     max-width: 600px;
@@ -76,7 +76,7 @@ button { cursor: pointer; border: none; }
     line-height: 1.8;
     font-size: 14px;
 }
-
+ 
 .main-button {
     background: var(--red);
     color: white;
@@ -89,25 +89,25 @@ button { cursor: pointer; border: none; }
     transition: 0.2s ease;
     box-shadow: 0 6px 25px rgba(237, 41, 57, 0.25);
 }
-
+ 
 .main-button:hover {
     background: #ff4050;
     transform: translateY(-2px);
     box-shadow: 0 10px 30px rgba(237, 41, 57, 0.4);
 }
-
+ 
 .controls-help { color: var(--muted); font-size: 11px; letter-spacing: 2px; margin-top: 30px; }
 .small-note { color: #687789; font-size: 10px; letter-spacing: 2px; margin-top: 12px; }
-
-
+ 
+ 
 /* ========================= DRIVER SELECTION ========================= */
-
+ 
 .selection-screen {
     background: radial-gradient(circle at 50% 0%, #20354b, transparent 60%), #080d16;
     overflow-y: auto;
     padding: 35px 5%;
 }
-
+ 
 .selection-shell {
     max-width: 1450px;
     margin: 0 auto;
@@ -115,26 +115,26 @@ button { cursor: pointer; border: none; }
     display: flex;
     flex-direction: column;
 }
-
+ 
 .selection-heading { text-align: center; margin-bottom: 30px; }
-
+ 
 .selection-heading h2 {
     font-family: 'Orbitron', sans-serif;
     font-size: clamp(28px, 4vw, 46px);
     font-weight: 900;
     margin-bottom: 12px;
 }
-
+ 
 .selection-heading h2 span { color: var(--red); }
 .selection-heading > p:last-child { color: var(--muted); font-size: 13px; }
-
+ 
 .driver-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 12px;
     padding-bottom: 30px;
 }
-
+ 
 .driver-card {
     position: relative;
     min-height: 112px;
@@ -147,16 +147,16 @@ button { cursor: pointer; border: none; }
     border-radius: 5px;
     transition: 0.2s ease;
 }
-
+ 
 .driver-card:hover { transform: translateY(-3px); background: #26384e; }
-
+ 
 .driver-card.selected {
     border: 2px solid var(--yellow);
     border-left: 6px solid var(--team-color, #fff);
     background: #26384e;
     box-shadow: 0 0 20px rgba(255, 212, 59, 0.15);
 }
-
+ 
 .driver-number {
     position: absolute;
     right: 14px;
@@ -166,7 +166,7 @@ button { cursor: pointer; border: none; }
     font-weight: 900;
     opacity: 0.2;
 }
-
+ 
 .driver-name {
     display: block;
     font-family: 'Orbitron', sans-serif;
@@ -175,9 +175,9 @@ button { cursor: pointer; border: none; }
     margin-bottom: 8px;
     padding-right: 28px;
 }
-
+ 
 .driver-team { display: block; font-size: 10px; color: #aeb9c8; letter-spacing: 1px; }
-
+ 
 .selection-footer {
     position: sticky;
     bottom: 0;
@@ -191,12 +191,12 @@ button { cursor: pointer; border: none; }
     border-radius: 6px;
     margin-top: auto;
 }
-
+ 
 .selected-driver-box { display: flex; flex-direction: column; gap: 7px; }
 .selected-label { color: var(--yellow); font-size: 9px; letter-spacing: 2px; }
 .selected-driver-box strong { font-family: 'Orbitron', sans-serif; font-size: 13px; }
 .selection-actions { display: flex; gap: 12px; align-items: center; }
-
+ 
 .small-button {
     padding: 12px 18px;
     color: white;
@@ -208,17 +208,17 @@ button { cursor: pointer; border: none; }
     font-weight: 700;
     letter-spacing: 1px;
 }
-
+ 
 .small-button:hover { background: #354960; }
-
-
+ 
+ 
 /* ========================= RACE SCREEN ========================= */
-
+ 
 #race-screen { background: #18251b; overflow: hidden; }
-
+ 
 #three-container { position: absolute; inset: 0; width: 100%; height: 100%; }
 #three-container canvas { display: block; width: 100%; height: 100%; }
-
+ 
 .top-hud {
     position: absolute;
     z-index: 5;
@@ -232,12 +232,12 @@ button { cursor: pointer; border: none; }
     background: linear-gradient(180deg, rgba(5, 9, 15, 0.94), rgba(5, 9, 15, 0.55));
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
-
+ 
 .brand { font-family: 'Orbitron', sans-serif; font-size: 15px; font-weight: 900; letter-spacing: 2px; }
 .race-info { font-size: 10px; color: #aeb9c8; letter-spacing: 1px; }
 .race-tools { display: flex; align-items: center; gap: 10px; }
 .race-tools label { font-size: 9px; color: var(--muted); letter-spacing: 1px; }
-
+ 
 .race-tools select {
     color: white;
     background: #182638;
@@ -246,7 +246,7 @@ button { cursor: pointer; border: none; }
     border-radius: 3px;
     font-size: 10px;
 }
-
+ 
 .dashboard {
     position: absolute;
     z-index: 5;
@@ -255,7 +255,7 @@ button { cursor: pointer; border: none; }
     display: flex;
     gap: 8px;
 }
-
+ 
 .stat {
     min-width: 100px;
     padding: 12px 15px;
@@ -267,11 +267,11 @@ button { cursor: pointer; border: none; }
     border-radius: 4px;
     backdrop-filter: blur(8px);
 }
-
+ 
 .stat span { font-size: 9px; color: #aeb9c8; letter-spacing: 1px; }
 .stat strong { font-family: 'Orbitron', sans-serif; font-size: 18px; font-weight: 800; }
 .stat small { font-size: 9px; color: var(--yellow); }
-
+ 
 .bottom-hud {
     position: absolute;
     z-index: 5;
@@ -283,10 +283,10 @@ button { cursor: pointer; border: none; }
     gap: 20px;
     background: linear-gradient(0deg, rgba(5, 9, 15, 0.95), rgba(5, 9, 15, 0.5));
 }
-
+ 
 #race-message { color: var(--yellow); font-family: 'Orbitron', sans-serif; font-weight: 800; font-size: 14px; }
 .controls { color: #c4ced9; font-size: 9px; letter-spacing: 0.5px; }
-
+ 
 .countdown {
     position: absolute;
     z-index: 10;
@@ -299,10 +299,10 @@ button { cursor: pointer; border: none; }
     text-shadow: 0 5px 35px rgba(0, 0, 0, 0.6);
     white-space: nowrap;
 }
-
-
+ 
+ 
 /* ---------- TV-style timing tower ---------- */
-
+ 
 .leaderboard {
     position: absolute;
     z-index: 5;
@@ -313,7 +313,7 @@ button { cursor: pointer; border: none; }
     font-family: 'Orbitron', sans-serif;
     filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
 }
-
+ 
 .lb-header {
     display: flex;
     justify-content: space-between;
@@ -324,9 +324,9 @@ button { cursor: pointer; border: none; }
     letter-spacing: 1px;
     border-radius: 3px 3px 0 0;
 }
-
+ 
 .lb-list { position: relative; height: 528px; }
-
+ 
 .lb-row {
     position: absolute;
     left: 0; right: 0;
@@ -338,7 +338,7 @@ button { cursor: pointer; border: none; }
     font-weight: 700;
     transition: transform 0.45s cubic-bezier(0.3, 0.8, 0.3, 1);
 }
-
+ 
 .lb-pos {
     width: 26px;
     height: 100%;
@@ -347,14 +347,14 @@ button { cursor: pointer; border: none; }
     background: var(--white);
     color: #0a1019;
 }
-
+ 
 .lb-bar { width: 5px; height: 100%; }
 .lb-code { flex: 1; padding-left: 9px; letter-spacing: 1px; }
 .lb-gap { padding-right: 8px; font-family: 'Roboto Mono', monospace; font-size: 10px; color: #c4ced9; }
-
+ 
 .lb-row.me { background: rgba(255, 212, 59, 0.95); color: #0a1019; }
 .lb-row.me .lb-gap { color: #0a1019; }
-
+ 
 .damage-indicator {
     position: absolute;
     z-index: 6;
@@ -371,15 +371,15 @@ button { cursor: pointer; border: none; }
     letter-spacing: 1px;
     animation: damagePulse 1s ease-in-out infinite;
 }
-
+ 
 @keyframes damagePulse {
     0%, 100% { opacity: 1; }
     50% { opacity: 0.55; }
 }
-
-
+ 
+ 
 /* ========================= QUIZ SCREEN ========================= */
-
+ 
 .quiz-screen, .results-screen {
     display: flex;
     justify-content: center;
@@ -387,7 +387,7 @@ button { cursor: pointer; border: none; }
     padding: 25px;
     background: radial-gradient(circle at 50% 30%, #263c54, transparent 65%), #080d16;
 }
-
+ 
 .quiz-card, .results-card {
     width: min(100%, 680px);
     padding: 45px;
@@ -397,13 +397,13 @@ button { cursor: pointer; border: none; }
     border-radius: 7px;
     box-shadow: 0 20px 80px rgba(0, 0, 0, 0.4);
 }
-
+ 
 .quiz-card h2, .results-card h2 {
     font-family: 'Orbitron', sans-serif;
     font-size: 32px;
     margin-bottom: 20px;
 }
-
+ 
 .quiz-meta {
     display: flex;
     justify-content: space-between;
@@ -411,7 +411,7 @@ button { cursor: pointer; border: none; }
     gap: 12px;
     margin-bottom: 25px;
 }
-
+ 
 .topic-tag {
     display: inline-block;
     padding: 8px 12px;
@@ -421,7 +421,7 @@ button { cursor: pointer; border: none; }
     font-size: 10px;
     letter-spacing: 2px;
 }
-
+ 
 .quiz-progress {
     font-family: 'Orbitron', sans-serif;
     font-size: 10px;
@@ -429,11 +429,11 @@ button { cursor: pointer; border: none; }
     letter-spacing: 2px;
     color: var(--muted);
 }
-
+ 
 #question-text { font-size: 15px; line-height: 1.8; color: #e0e7ef; margin-bottom: 25px; }
-
+ 
 .answers { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-
+ 
 .answer-button {
     padding: 15px;
     color: white;
@@ -443,20 +443,20 @@ button { cursor: pointer; border: none; }
     border-radius: 4px;
     transition: 0.2s ease;
 }
-
+ 
 .answer-button:hover:not(:disabled) { border-color: var(--yellow); background: #30435a; }
 .answer-button:disabled { cursor: default; opacity: 0.75; }
 .answer-button.correct { background: rgba(75, 224, 140, 0.22); border-color: var(--green); opacity: 1; }
 .answer-button.wrong { background: rgba(237, 41, 57, 0.25); border-color: var(--red); opacity: 1; }
-
+ 
 .feedback { min-height: 30px; margin-top: 20px; font-size: 13px; line-height: 1.6; }
-
-
+ 
+ 
 /* ========================= RESULTS / PODIUM ========================= */
-
+ 
 .results-card { text-align: center; }
 .results-card h2 span { color: var(--red); }
-
+ 
 .podium-summary {
     font-family: 'Orbitron', sans-serif;
     font-size: 12px;
@@ -464,7 +464,7 @@ button { cursor: pointer; border: none; }
     color: #d3dce6;
     margin-bottom: 8px;
 }
-
+ 
 .result-stat {
     display: flex;
     justify-content: space-between;
@@ -475,11 +475,11 @@ button { cursor: pointer; border: none; }
     border: 1px solid var(--border);
     border-radius: 4px;
 }
-
+ 
 .result-stat span { font-size: 11px; color: var(--muted); letter-spacing: 1px; }
 .result-stat strong { font-family: 'Orbitron', sans-serif; color: var(--yellow); font-size: 22px; }
 .results-card .main-button { margin-top: 25px; }
-
+ 
 /* While the 3D podium plays, the HUD disappears and the results card floats over the scene */
 #race-screen.podium-active .top-hud,
 #race-screen.podium-active .dashboard,
@@ -489,14 +489,14 @@ button { cursor: pointer; border: none; }
 #race-screen.podium-active .countdown {
     display: none !important;
 }
-
+ 
 .results-screen.over-podium {
     background: transparent;
     align-items: flex-end;
     padding-bottom: 26px;
     pointer-events: none;
 }
-
+ 
 .over-podium .results-card {
     pointer-events: auto;
     width: min(100%, 500px);
@@ -504,33 +504,33 @@ button { cursor: pointer; border: none; }
     opacity: 0;
     animation: fadeUp 0.8s ease 3.2s forwards;
 }
-
+ 
 .over-podium .results-card h2 { font-size: 24px; margin-bottom: 10px; }
 .over-podium .result-stat { padding: 11px 16px; margin: 8px 0; }
 .over-podium .results-card .main-button { margin-top: 14px; }
-
+ 
 @keyframes fadeUp {
     from { opacity: 0; transform: translateY(25px); }
     to { opacity: 1; transform: none; }
 }
-
-
+ 
+ 
 /* ========================= RESPONSIVE ========================= */
-
+ 
 @media (max-height: 800px) {
     .leaderboard { transform: scale(0.82); }
 }
-
+ 
 @media (max-height: 660px) {
     .leaderboard { transform: scale(0.62); }
 }
-
+ 
 @media (max-width: 900px) {
     .driver-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .race-info { display: none; }
     .controls { max-width: 55%; line-height: 1.8; }
 }
-
+ 
 @media (max-width: 600px) {
     .selection-screen { padding: 20px 12px; }
     .driver-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
@@ -551,3 +551,4 @@ button { cursor: pointer; border: none; }
     .quiz-card h2, .results-card h2 { font-size: 24px; }
     .answers { grid-template-columns: 1fr; }
 }
+ 
