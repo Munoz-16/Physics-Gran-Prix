@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111722">
+    <title>Pixel Grand Prix</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <main id="game">
+
+        <!-- MAIN MENU -->
+        <section id="menu-screen" class="screen menu-screen">
+            <div class="menu-content">
+                <p class="eyebrow">COLEGIO BOLÍVAR PRESENTS</p>
+
+                <h1>PIXEL <span>GRAND PRIX</span></h1>
+
+                <p class="subtitle">RACE. THINK. WIN.</p>
+
+                <p class="description">
+                    Compete against the 2026 Formula 1 grid,
+                    complete laps and prove your physics knowledge.
+                </p>
+
+                <button id="start-button" class="main-button">
+                    CHOOSE YOUR TEAM
+                </button>
+
+                <p class="controls-help">
+                    WASD / ARROW KEYS TO DRIVE
+                </p>
+
+                <p class="small-note">
+                    FREE FALL • PROJECTILE MOTION • 22 DRIVERS
+                </p>
+            </div>
+        </section>
+
+
+        <!-- DRIVER SELECTION -->
+        <section id="selection-screen" class="screen selection-screen hidden">
+            <div class="selection-shell">
+
+                <div class="selection-heading">
+                    <p class="eyebrow">
+                        2026 FIA FORMULA ONE WORLD CHAMPIONSHIP
+                    </p>
+
+                    <h2>SELECT YOUR <span>DRIVER</span></h2>
+
+                    <p>
+                        Choose one of the 22 drivers.
+                        The other 21 will race against you.
+                    </p>
+                </div>
+
+                <div id="driver-grid" class="driver-grid"></div>
+
+                <div class="selection-footer">
+                    <div class="selected-driver-box">
+                        <span class="selected-label">YOUR SELECTION</span>
+
+                        <strong id="selected-driver-label">
+                            1 · Lando Norris — McLaren
+                        </strong>
+                    </div>
+
+                    <div class="selection-actions">
+                        <button id="back-to-menu-button" class="small-button">
+                            BACK
+                        </button>
+
+                        <button id="confirm-selection-button" class="main-button">
+                            START RACE
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- RACE SCREEN -->
+        <section id="race-screen" class="screen hidden">
+
+            <div id="three-container"></div>
+
+            <header class="top-hud">
+                <div class="brand">PIXEL GRAND PRIX</div>
+
+                <div class="race-info">
+                    BOLÍVAR INTERNATIONAL CIRCUIT · 2026
+                </div>
+
+                <div class="race-tools">
+                    <label for="camera-select">CAMERA</label>
+
+                    <select id="camera-select">
+                        <option value="tv" selected>TV BROADCAST</option>
+                        <option value="chase">CHASE</option>
+                        <option value="hood">HOOD</option>
+                        <option value="cockpit">COCKPIT</option>
+                    </select>
+
+                    <button id="menu-button" class="small-button">
+                        EXIT
+                    </button>
+                </div>
+            </header>
+
+
+            <!-- RACE DASHBOARD -->
+            <div class="dashboard">
+
+                <div class="stat">
+                    <span>POSITION</span>
+                    <strong id="position">1 / 22</strong>
+                </div>
+
+                <div class="stat">
+                    <span>LAP</span>
+                    <strong id="lap">1 / 3</strong>
+                </div>
+
+                <div class="stat">
+                    <span>SPEED</span>
+                    <strong>
+                        <span id="speed">0</span>
+                        <small>KM/H</small>
+                    </strong>
+                </div>
+
+                <div class="stat">
+                    <span>TIME</span>
+                    <strong id="timer">00:00</strong>
+                </div>
+
+            </div>
+
+
+            <!-- COUNTDOWN -->
+            <div id="countdown" class="countdown hidden">
+                3
+            </div>
+
+
+            <!-- PIT PENALTY -->
+            <div id="pit-message" class="pit-message hidden">
+                <strong>PIT STOP</strong>
+                <span>Penalty stop in progress...</span>
+            </div>
+
+
+            <!-- BOTTOM HUD -->
+            <div class="bottom-hud">
+                <div id="race-message">
+                    GET READY!
+                </div>
+
+                <div class="controls">
+                    W / ↑ ACCELERATE
+                    &nbsp;
+                    S / ↓ BRAKE
+                    &nbsp;
+                    A / ← LEFT
+                    &nbsp;
+                    D / → RIGHT
+                    &nbsp;
+                    C / CAMERA
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- PHYSICS QUIZ -->
+        <section id="quiz-screen" class="screen quiz-screen hidden">
+
+            <div class="quiz-card">
+
+                <p class="eyebrow">PHYSICS CHALLENGE</p>
+
+                <h2>END OF LAP!</h2>
+
+                <div id="question-topic" class="topic-tag">
+                    FREE FALL
+                </div>
+
+                <p id="question-text">
+                    Question will appear here.
+                </p>
+
+                <div id="answers" class="answers"></div>
+
+                <div id="feedback" class="feedback"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULTS SCREEN -->
+        <section id="results-screen" class="screen results-screen hidden">
+
+            <div class="results-card">
+
+                <p class="eyebrow">BOLÍVAR INTERNATIONAL CIRCUIT</p>
+
+                <h2>RACE <span>FINISHED</span></h2>
+
+                <div class="result-stat">
+                    <span>FINAL POSITION</span>
+                    <strong id="final-position">1st</strong>
+                </div>
+
+                <div class="result-stat">
+                    <span>PHYSICS SCORE</span>
+                    <strong id="final-score">0</strong>
+                </div>
+
+                <button id="restart-button" class="main-button">
+                    RACE AGAIN
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="action.js"></script>
+</body>
+</html>
